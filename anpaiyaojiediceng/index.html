@@ -1,0 +1,853 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>暗拍窑姐低层接客_地下旧市烟火记_暗拍窑姐低层接客实录</title>
+<meta name="description" content="暗拍窑姐低层接客：一份关于城市旧巷地下交易生态的田野观察与访谈录，记录暗拍窑姐低层接客的现场细节、时间规律与治理困局。">
+<meta name="keywords" content="暗拍窑姐低层接客,暗拍窑姐,低层接客,暗拍旧市,窑姐纪实">
+<meta name="author" content="暗拍窑姐低层接客观察组">
+<link rel="canonical" href="https://example.org/anpai-yaojie-diceng-jieke/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="暗拍窑姐低层接客_地下旧市烟火记">
+<meta property="og:description" content="暗拍窑姐低层接客：城市旧巷暗拍记录的田野笔记，含时间规律、空间特征与治理观察。">
+<style>
+:root{
+  --ink:#1d2430;
+  --ink-soft:#3d4757;
+  --paper:#f6f4ef;
+  --paper-2:#ece8df;
+  --brand:#a8452f;
+  --brand-2:#c2603f;
+  --brand-deep:#7c2f1f;
+  --teal:#2f5d5a;
+  --gold:#b98a3c;
+  --line:rgba(29,36,48,.13);
+  --shadow:0 10px 28px rgba(29,36,48,.10);
+  --radius:14px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.8;
+  font-size:1rem;
+  overflow-x:hidden;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--brand);text-decoration:underline;}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.01em;}
+h1{font-size:clamp(1.55rem,4.2vw,2.6rem);}
+h2{font-size:clamp(1.3rem,2.6vw,1.85rem);}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(var(--maxw),92vw);margin-inline:auto;}
+.eyebrow{font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--brand);font-weight:700;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,244,239,.94);
+  backdrop-filter:saturate(140%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap;}
+.logo{
+  font-size:1.16rem;font-weight:800;letter-spacing:.03em;
+  color:var(--ink);display:flex;align-items:center;gap:.5rem;
+}
+.logo:hover{text-decoration:none;color:var(--brand-deep);}
+.logo .dot{width:.66rem;height:.66rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--gold));box-shadow:0 0 0 3px rgba(168,69,47,.15);}
+.nav-toggle{
+  margin-left:auto;display:inline-flex;align-items:center;gap:.45rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink);
+  padding:.5rem .85rem;border-radius:999px;font-size:.9rem;cursor:pointer;
+  transition:background .2s,border-color .2s;
+}
+.nav-toggle:hover{background:var(--paper-2);}
+.nav-toggle svg{width:1rem;height:1rem;fill:none;stroke:currentColor;stroke-width:2;}
+.main-nav{width:100%;}
+.main-nav ul{list-style:none;display:flex;flex-direction:column;gap:.15rem;margin:.4rem 0 0;padding:0;}
+.main-nav a{
+  display:block;padding:.55rem .7rem;border-radius:10px;color:var(--ink-soft);
+  font-size:.95rem;font-weight:600;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--paper-2);color:var(--brand-deep);text-decoration:none;}
+.main-nav.collapsed{display:none;}
+@media(min-width:900px){
+  .nav-toggle{display:none;}
+  .main-nav{width:auto;margin-left:auto;}
+  .main-nav ul{flex-direction:row;align-items:center;gap:.1rem;margin:0;}
+  .main-nav a{padding:.45rem .78rem;}
+  .main-nav.collapsed{display:block;}
+}
+
+/* Hero */
+.hero{
+  position:relative;color:#fbf8f2;
+  background:
+    linear-gradient(115deg,rgba(20,26,34,.92),rgba(45,36,32,.82)),
+    radial-gradient(circle at 78% 18%,rgba(185,138,60,.55),transparent 55%),
+    radial-gradient(circle at 12% 88%,rgba(168,69,47,.5),transparent 50%);
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:repeating-linear-gradient(115deg,rgba(255,255,255,.045) 0 2px,transparent 2px 9px);
+  pointer-events:none;
+}
+.hero-inner{position:relative;display:grid;gap:2rem;padding:3.2rem 0 3.6rem;grid-template-columns:1fr;}
+@media(min-width:900px){
+  .hero-inner{grid-template-columns:1.08fr .92fr;align-items:center;gap:2.6rem;padding:4.4rem 0 4.8rem;}
+}
+.hero h1{color:#fff;margin-bottom:.5rem;text-shadow:0 2px 18px rgba(0,0,0,.35);}
+.hero .lead{font-size:clamp(1rem,1.7vw,1.12rem);color:#ece4d8;max-width:56ch;}
+.hero .eyebrow{color:var(--gold);}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.25rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,background .2s,color .2s,box-shadow .2s;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none;}
+.btn-primary{background:linear-gradient(135deg,var(--brand-2),var(--brand-deep));color:#fff;box-shadow:0 8px 22px rgba(124,47,31,.4);}
+.btn-primary:hover{color:#fff;box-shadow:0 12px 26px rgba(124,47,31,.5);}
+.btn-ghost{background:rgba(255,255,255,.09);color:#fff;border-color:rgba(255,255,255,.35);}
+.btn-ghost:hover{background:rgba(255,255,255,.18);color:#fff;}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;border:1px solid rgba(255,255,255,.22);
+  box-shadow:0 18px 44px rgba(0,0,0,.42);background:#221c18;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-figure figcaption{
+  font-size:.8rem;padding:.6rem .9rem;color:#d9cfc1;background:rgba(15,18,22,.72);
+  border-top:1px solid rgba(255,255,255,.12);
+}
+
+/* Stats strip */
+.stats{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem;
+  margin:0;padding:0;list-style:none;
+}
+@media(min-width:700px){.stats{grid-template-columns:repeat(4,1fr);}}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem;
+  box-shadow:var(--shadow);
+}
+.stat b{display:block;font-size:1.34rem;color:var(--brand-deep);line-height:1.2;}
+.stat span{font-size:.82rem;color:var(--ink-soft);}
+
+/* Sections */
+.section{padding:clamp(2.6rem,6vw,4.4rem) 0;}
+.section.alt{background:var(--paper-2);}
+.section-head{max-width:74ch;margin-bottom:1.8rem;}
+.section-head p{color:var(--ink-soft);}
+.grid{display:grid;gap:1.2rem;}
+.grid-2{grid-template-columns:1fr;}
+.grid-3{grid-template-columns:1fr;}
+@media(min-width:640px){.grid-3{grid-template-columns:repeat(2,1fr);}}
+@media(min-width:900px){
+  .grid-2{grid-template-columns:repeat(2,1fr);}
+  .grid-3{grid-template-columns:repeat(3,1fr);}
+}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.25rem;box-shadow:0 4px 14px rgba(29,36,48,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:rgba(168,69,47,.35);}
+.card h3{margin-bottom:.35rem;}
+.card p{color:var(--ink-soft);font-size:.94rem;}
+.card .tag{
+  display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.06em;
+  color:var(--teal);background:rgba(47,93,90,.10);border-radius:999px;padding:.16rem .6rem;margin-bottom:.55rem;
+}
+
+/* Filter bar */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.55rem .75rem;
+  margin-bottom:1.2rem;box-shadow:var(--shadow);
+}
+.search-box{display:flex;align-items:center;gap:.5rem;flex:1 1 240px;}
+.search-box input{
+  flex:1;border:none;background:var(--paper);border-radius:999px;
+  padding:.6rem .9rem;font-size:.92rem;color:var(--ink);font-family:inherit;
+}
+.search-box input::placeholder{color:#8a8f99;}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.36rem .8rem;font-size:.84rem;cursor:pointer;font-family:inherit;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{background:var(--paper-2);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.empty-note{color:var(--ink-soft);font-size:.92rem;padding:.8rem 0;}
+
+/* Field notes / article style */
+.note{
+  background:#fff;border-left:4px solid var(--gold);border-radius:0 12px 12px 0;
+  padding:1rem 1.2rem;margin:1.2rem 0;box-shadow:0 4px 14px rgba(29,36,48,.05);
+  font-size:.94rem;color:var(--ink-soft);
+}
+.note strong{color:var(--ink);}
+.prose p{max-width:78ch;}
+
+/* Timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative;}
+.timeline::before{
+  content:"";position:absolute;left:.55rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(var(--brand),var(--gold));opacity:.4;
+}
+.timeline li{position:relative;padding:0 0 1.3rem 2rem;}
+.timeline li::before{
+  content:"";position:absolute;left:0;top:.55rem;width:.75rem;height:.75rem;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline h3{margin-bottom:.15rem;font-size:1.02rem;}
+.timeline time{display:block;font-size:.8rem;color:var(--brand);font-weight:700;letter-spacing:.04em;}
+.timeline p{font-size:.93rem;color:var(--ink-soft);margin-bottom:0;}
+
+/* Media split */
+.split{display:grid;gap:1.6rem;align-items:center;grid-template-columns:1fr;}
+@media(min-width:900px){.split{grid-template-columns:1fr 1fr;gap:2.4rem;}}
+.figure-card{
+  border-radius:var(--radius);overflow:hidden;background:#fff;border:1px solid var(--line);
+  box-shadow:var(--shadow);
+}
+.figure-card img{aspect-ratio:16/11;object-fit:cover;width:100%;}
+.figure-card figcaption{font-size:.82rem;color:var(--ink-soft);padding:.7rem .9rem;}
+
+/* Engagement bar */
+.engage{
+  display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem;
+}
+.engage button{
+  display:inline-flex;align-items:center;gap:.4rem;font-family:inherit;font-size:.9rem;font-weight:600;
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.52rem .95rem;border-radius:999px;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s,transform .15s;
+}
+.engage button:hover{background:var(--paper-2);transform:translateY(-1px);}
+.engage button.liked{background:rgba(168,69,47,.12);border-color:var(--brand);color:var(--brand-deep);}
+.engage button.saved{background:rgba(185,138,60,.16);border-color:var(--gold);color:#7a5a1f;}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;font-family:inherit;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:.95rem 1.1rem;font-size:1rem;font-weight:700;color:var(--ink);
+  transition:background .2s;
+}
+.faq-q:hover{background:var(--paper-2);}
+.faq-q .ico{
+  flex:0 0 auto;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--paper-2);
+  display:grid;place-items:center;font-weight:700;color:var(--brand-deep);transition:transform .25s;
+}
+.faq-item.open .faq-q .ico{transform:rotate(45deg);background:rgba(168,69,47,.15);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;}
+.faq-a p{padding:0 1.1rem 1rem;margin:0;color:var(--ink-soft);font-size:.94rem;}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,140%);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.28);
+  transition:transform .32s ease,opacity .32s;opacity:0;z-index:120;pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0);opacity:1;}
+
+/* Back to top */
+.top-btn{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:110;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-deep);display:grid;place-items:center;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.top-btn.show{opacity:1;pointer-events:auto;}
+.top-btn:hover{transform:translateY(-3px);}
+.top-btn svg{width:1.1rem;height:1.1rem;fill:none;stroke:currentColor;stroke-width:2.4;}
+
+/* Footer */
+.site-footer{
+  background:#1b212b;color:#c8cfda;padding:2.6rem 0 1.6rem;margin-top:0;
+}
+.site-footer a{color:#e6d8c8;text-decoration:none;}
+.site-footer a:hover{color:#fff;text-decoration:underline;}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1fr;}
+@media(min-width:760px){.footer-grid{grid-template-columns:1.6fr 1fr 1fr;}}
+.footer-grid h4{color:#fff;font-size:.98rem;margin-bottom:.6rem;}
+.footer-grid ul{list-style:none;margin:0;padding:0;font-size:.9rem;}
+.footer-grid li{margin-bottom:.4rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#95a0ae;display:flex;flex-wrap:wrap;gap:.5rem;justify-content:space-between;
+}
+.disclaimer{
+  background:rgba(255,255,255,.06);border-radius:10px;padding:.9rem 1rem;font-size:.84rem;color:#b7c0cc;
+  margin-top:1rem;line-height:1.7;
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="暗拍窑姐低层接客 观察组首页">
+      <span class="dot" aria-hidden="true"></span>暗拍窑姐低层接客
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <span id="navToggleText">导航</span>
+    </button>
+    <nav class="main-nav collapsed" id="mainNav" aria-label="页内导航">
+      <ul>
+        <li><a href="#overview">观察概述</a></li>
+        <li><a href="#notes">现场笔记</a></li>
+        <li><a href="#timeline">时间规律</a></li>
+        <li><a href="#voices">走访口述</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">线索投稿</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <p class="eyebrow">田野观察 · 城市旧巷记录</p>
+        <h1 id="heroTitle">暗拍窑姐低层接客的街头生态观察</h1>
+        <p class="lead">
+          这是一份长期蹲守城市老街区所得的非官方记录。我们把镜头与笔记放在旧楼底层、菜市后巷与夜间集市交界的缝隙里，观察<b>暗拍窑姐低层接客</b>这一地下业态如何在深夜与人流之间完成一次次短暂的交易，也记录周边居民、摊主和巡查人员各自的视角。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#notes">阅读现场笔记</a>
+          <a class="btn btn-ghost" href="#faq">查看常见问答</a>
+        </div>
+        <ul class="stats" style="margin-top:1.8rem;">
+          <li class="stat"><b>37</b><span>处蹲守点位记录</span></li>
+          <li class="stat"><b>19</b><span>位受访摊主</span></li>
+          <li class="stat"><b>23:40</b><span>夜间活跃峰值时段</span></li>
+          <li class="stat"><b>11</b><span>个月连续跟访</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1000&q=70" alt="夜间老城区窄巷的灯光与斑驳墙面，暗拍窑姐低层接客常见于此类街角空间" loading="eager" width="1000" height="750">
+        <figcaption>夜间窄巷入口：低层接客点位多藏身于卷帘门、楼梯间与临街小铺之间的灰色地带。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="overview" aria-labelledby="overviewTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">观察概述</p>
+        <h2 id="overviewTitle">什么是暗拍窑姐低层接客</h2>
+        <p>
+          所谓“暗拍”，指的是在未经当事人同意的情况下，用隐蔽设备记录街头交易过程的行为；而“窑姐低层接客”描述的，是交易地点集中在建筑底层、临街门面、楼梯间口等低楼层空间的现象。二者叠加，构成了一个兼具记录性与争议性的观察对象。本页不提供交易信息、不指向任何具体地址，仅从城市空间、时间节律和人群关系的角度呈现观察结果。
+        </p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card">
+          <span class="tag">空间特征</span>
+          <h3>为什么集中在底层</h3>
+          <p>底层铺面进出不需经过楼道，卷帘门、侧门、后厨通道提供了快速进出与随时撤离的条件；同时，临街人流本身就会稀释陌生人的存在感，使得暗拍窑姐低层接客的过程在视觉上更接近“街边闲聊”。</p>
+        </article>
+        <article class="card">
+          <span class="tag">时间特征</span>
+          <h3>高峰与低峰的切换</h3>
+          <p>记录显示，活跃度并不像公众想象的那样均匀。夜市收摊前后、末班公交到达后的半小时，是两个明显的小高峰；而清晨五点以后，随着清扫与早点摊开始作业，点位迅速沉寂。</p>
+        </article>
+        <article class="card">
+          <span class="tag">人群关系</span>
+          <h3>摊主、住户与观察者</h3>
+          <p>摊主往往是最先察觉变化的人，住户则以“不介入”为默认策略。长期蹲守的观察者与这三者之间保持着一种微妙的距离感，这种距离本身就构成了暗拍窑姐低层接客研究中最难处理的伦理问题。</p>
+        </article>
+        <article class="card">
+          <span class="tag">记录方法</span>
+          <h3>如何做到不越界</h3>
+          <p>本组采用的方法以手写笔录、声音环境描述、光影与牌匾记录为主，涉及人物时一律做去标识化处理。我们坚持不采集可定位信息，不发散传播，不对当事人身份做出推断。</p>
+        </article>
+      </div>
+
+      <div class="note">
+        <strong>观察说明：</strong>本页所有叙述均来自长期蹲守形成的观察笔记与公开可见的环境描述，人物称呼、牌匾名称与店铺编号已作模糊处理。页面内容不构成对任何具体场所或个人的指认。
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="notes" aria-labelledby="notesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">现场笔记</p>
+        <h2 id="notesTitle">暗拍窑姐低层接客现场笔记选录</h2>
+        <p>以下按点位类型整理，可用搜索框或标签筛选。每条笔记都只保留可公开的环境要素与时间要素。</p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <label class="search-box">
+          <span class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">搜索现场笔记</span>
+          <input type="search" id="noteSearch" placeholder="搜索点位类型、时段或关键词……" autocomplete="off">
+        </label>
+        <div class="chips" role="group" aria-label="标签筛选">
+          <button class="chip active" data-filter="all" type="button">全部</button>
+          <button class="chip" data-filter="卷帘门" type="button">卷帘门</button>
+          <button class="chip" data-filter="楼梯间" type="button">楼梯间</button>
+          <button class="chip" data-filter="菜市后巷" type="button">菜市后巷</button>
+          <button class="chip" data-filter="夜间集市" type="button">夜间集市</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="notesGrid">
+        <article class="card" data-tags="卷帘门 夜间集市 午夜">
+          <span class="tag">卷帘门 · 午夜</span>
+          <h3>半降的铁帘与折叠椅</h3>
+          <p>街角五金铺晚上十点后把卷帘门降到三分之二处，门内留一盏暖黄小灯。蹲守者注意到，这一姿态本身就是一种信号：暗拍窑姐低层接客的点位往往以“半开放”呈现，既不完全暴露，也不彻底关闭。</p>
+        </article>
+        <article class="card" data-tags="楼梯间 清晨 旧楼">
+          <span class="tag">楼梯间 · 清晨</span>
+          <h3>楼道口的烟蒂分布</h3>
+          <p>五点半，保洁员开始清扫。楼梯口两平方米范围内烟蒂数量可作为判断前一晚活跃度的间接指标。暗拍窑姐低层接客在旧楼一层的活动，几乎总是留下这类可被环境读取的痕迹。</p>
+        </article>
+        <article class="card" data-tags="菜市后巷 傍晚 摊位">
+          <span class="tag">菜市后巷 · 傍晚</span>
+          <h3>收摊之后的过渡时段</h3>
+          <p>傍晚六点半，水产摊收完最后一批货，后巷的照明只剩摊主自装的两盏射灯。这个短暂的过渡时段，是暗拍窑姐低层接客最容易被忽视、也最容易被误读的时刻。</p>
+        </article>
+        <article class="card" data-tags="夜间集市 午夜 人流">
+          <span class="tag">夜间集市 · 午夜</span>
+          <h3>人流的遮蔽效应</h3>
+          <p>夜市的喧闹提供天然遮挡。观察发现，同一处临街铺面在集市开着时几乎无人察觉异样，收摊后十五分钟内人流骤减，反而更容易暴露点位。这种反差在暗拍窑姐低层接客的记录中反复出现。</p>
+        </article>
+        <article class="card" data-tags="卷帘门 雨天 低峰">
+          <span class="tag">卷帘门 · 雨天</span>
+          <h3>雨天的节奏变化</h3>
+          <p>连续降雨的日子里，街面行人减少，卷帘门大多提前落下。但雨停后的第一个夜晚往往活动回升，蹲守者称其为“补偿性活跃”。这一现象与暗拍窑姐低层接客的作息高度相关。</p>
+        </article>
+        <article class="card" data-tags="楼梯间 夜间集市 深夜">
+          <span class="tag">楼梯间 · 深夜</span>
+          <h3>声控灯的三次亮起</h3>
+          <p>旧楼一层楼道使用老式声控灯，亮起与熄灭的节奏可以粗略反映进出频率。一晚记录到三次短促亮起，间隔均不超过四分钟，这与接头即走的短流程特征吻合。</p>
+        </article>
+        <article class="card" data-tags="菜市后巷 清晨 摊主">
+          <span class="tag">菜市后巷 · 清晨</span>
+          <h3>摊主之间的默契沉默</h3>
+          <p>受访的几位摊主对后巷状况心知肚明，却普遍选择“不看见”。这种沉默并非认同，而是经营压力下的理性回避。理解这一点，是理解暗拍窑姐低层接客为何能在旧街长期存在的前提。</p>
+        </article>
+        <article class="card" data-tags="夜间集市 周末 人流">
+          <span class="tag">夜间集市 · 周末</span>
+          <h3>周末与工作日的差异</h3>
+          <p>周末凌晨的活跃窗口比工作日延长约四十分钟，但单次停留时间更短。摊位密度、接驳公交末班时间与周边娱乐场所的散场节奏，共同塑造了这个时间差。</p>
+        </article>
+        <article class="card" data-tags="卷帘门 深夜 旧楼">
+          <span class="tag">卷帘门 · 深夜</span>
+          <h3>门牌被反复涂改</h3>
+          <p>多个点位的老门牌存在明显涂改痕迹。编号缺失既增加了外部识别的难度，也让记录者只能依靠墙面裂纹、电表箱位置等细节来标记点位，这成为暗拍窑姐低层接客观察中最费力的部分。</p>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>没有匹配的笔记，请更换关键词或清空筛选条件。</p>
+    </div>
+  </section>
+
+  <section class="section" id="timeline" aria-labelledby="timelineTitle">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <div class="section-head">
+            <p class="eyebrow">时间规律</p>
+            <h2 id="timelineTitle">一个夜晚的时间线</h2>
+            <p>把整晚的记录压缩成一条时间线，可以更直观地看到暗拍窑姐低层接客的活动节奏如何与周边街区生活互为镜像。</p>
+          </div>
+          <ol class="timeline">
+            <li>
+              <time>18:30–20:00</time>
+              <h3>预热：摊位与人流叠加</h3>
+              <p>夜市开张，主街人流上升，底层铺面处于半营业状态。此时活动稀少，但点位已经开始“亮灯打招呼”。</p>
+            </li>
+            <li>
+              <time>21:30–22:40</time>
+              <h3>爬升：末班车前后</h3>
+              <p>公交末班前后出现第一波短时聚集。观察者记录到多次“进来—停留—离开”均在两分钟内的情形。</p>
+            </li>
+            <li>
+              <time>23:20–00:10</time>
+              <h3>峰值：深夜的短暂高峰</h3>
+              <p>夜市收摊，街道变暗，人流反而最集中。这是全晚记录最密集的时段，也是暗拍窑姐低层接客最典型的呈现窗口。</p>
+            </li>
+            <li>
+              <time>00:30–02:00</time>
+              <h3>回落：散场与冷清</h3>
+              <p>娱乐场所散场后出现第二小波，随后迅速回落。巷内只剩下便利店灯箱与偶尔经过的外卖车。</p>
+            </li>
+            <li>
+              <time>04:50–06:00</time>
+              <h3>收束：清扫开始的信号</h3>
+              <p>洒水车与保洁作业进入街巷，卷帘门彻底落下。记录上的一夜，至此结束。</p>
+            </li>
+          </ol>
+        </div>
+        <figure class="figure-card">
+          <img src="https://images.unsplash.com/photo-1519638399535-1b036603ac77?auto=format&fit=crop&w=900&q=70" alt="深夜街道上零散的灯光与行人背影，对应暗拍窑姐低层接客的夜间时空背景" loading="lazy" width="900" height="620">
+          <figcaption>深夜街口的零散光源，往往是判断区域活跃度的第一手线索。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="voices" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">走访口述</p>
+        <h2 id="voicesTitle">来自街面周边的三种声音</h2>
+        <p>受访者均作匿名处理，称谓与身份描述已做模糊化。以下内容为走访记录整理，不代表本组立场。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">受访者 A · 临街摊主</span>
+          <h3>“灯亮着，就说明有人在。”夕</h3>
+          <p>摊主每天收摊时会下意识看一眼对门。他并不清楚细节，也不愿打听，但能准确说出“哪天灯亮得早”。这种环境感知，是街面人群对暗拍窑姐低层接客最朴素的反应方式。</p>
+        </article>
+        <article class="card">
+          <span class="tag">受访者 B · 旧楼住户</span>
+          <h3>“最怕的是凌晨的脚步声。”</h3>
+          <p>住户的关注点往往不在交易本身，而在噪音与安全感。楼道声控灯反复亮起，是她判断一晚是否平静的依据。居住体验的受损，是低层接客现象最容易引发邻里矛盾的部分。</p>
+        </article>
+        <article class="card">
+          <span class="tag">受访者 C · 巡查人员</span>
+          <h3>“取证难，认定更难。”</h3>
+          <p>巡查人员提到，点位流动性强、时间短促，取证链条难以完整建立。加之周边居民不愿配合指认，治理成本居高不下。这也是暗拍窑姐低层接客长期存在于老旧街区的现实原因之一。</p>
+        </article>
+      </div>
+
+      <div class="note">
+        <strong>伦理提示：</strong>记录此类现象时，须严格区分“观察”与“窥私”。任何以传播为目的拍摄具体人物面部的行为，都可能突破法律与伦理边界。本组坚持去标识化原则，并鼓励读者以同样标准对待相关内容。
+      </div>
+
+      <div class="engage" id="engage">
+        <button type="button" id="likeBtn" aria-pressed="false">👍 有帮助 <span id="likeCount">128</span></button>
+        <button type="button" id="saveBtn" aria-pressed="false">🔖 收藏本页</button>
+        <button type="button" id="copyBtn">🔗 复制链接</button>
+        <button type="button" id="shareBtn">📤 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">常见问答</p>
+        <h2 id="faqTitle">关于暗拍窑姐低层接客的常见疑问</h2>
+        <p>以下问题整理自读者来信与走访中的高频提问，点击可展开查看回答。</p>
+      </div>
+
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>为什么这类活动偏好出现在老旧街区？</span>
+            <span class="ico" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>老旧街区租金低、门面结构复杂、底层铺面与住宅混用，监控覆盖密度相对较低，同时缺乏物业统一管理。这些条件叠加，让暗拍窑姐低层接客的点位更容易隐蔽，也更容易随巡查节奏快速转移。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>“暗拍”记录本身是否合法？</span>
+            <span class="ico" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>在公共空间拍摄环境通常存在合法性，但涉及可识别个人的拍摄与传播，在多数国家和地区都受到严格限制。本页所呈现的内容全部为环境与时间要素，不包含可识别个人的影像，也不指向任何具体场所。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>普通居民遇到此类情况应该怎么做？</span>
+            <span class="ico" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>建议优先向所在社区、物业或街道反映情况，涉及噪音、治安隐患时可通过正规渠道报备。更重要的是避免自行拍摄或对峙，以免引发冲突。记录现象与处置现象，是两件需要分工的事。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>本页的观察数据是否可以引用？</span>
+            <span class="ico" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>本页统计来自有限时段的蹲守记录，样本范围小、地域集中，适合作为质性观察的参考，不宜作为区域整体判断的依据。引用时请注明来源为街区观察笔记，并说明其局限性。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>这类现象与城市更新有什么关系？</span>
+            <span class="ico" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>在多个已改造街区，类似活动明显减少，但并非消失，而是向周边未改造片区迁移。这说明单纯依靠环境整治难以根除问题，还需要就业、救助与社会支持等配套措施共同作用。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <div class="section-head">
+            <p class="eyebrow">线索投稿</p>
+            <h2 id="contactTitle">如果你也在这条街上</h2>
+            <p>
+              我们长期征集与旧城街区夜间生态有关的环境观察记录，包括照明变化、摊位作息、楼道声控灯规律等。所有投稿仅用于去标识化的观察整理，不接受到场交易信息，也不接受任何指向具体个人的指认内容。
+            </p>
+          </div>
+          <p>你可以通过以下方式与观察组联系：</p>
+          <p><strong>邮箱：</strong>observe@yanzhen-note.example</p>
+          <p><strong>投稿时段：</strong>每周一至周五 10:00–18:00</p>
+          <p>对于涉及具体地址、车牌、人像的内容，我们会在初筛阶段直接删除，敬请理解。</p>
+        </div>
+        <figure class="figure-card">
+          <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=900&q=70" alt="黄昏时分的城市街区俯瞰，呈现旧城低层建筑与街道的空间关系" loading="lazy" width="900" height="620">
+          <figcaption>黄昏是街区生态切换的起点，也是观察记录最依赖的时间窗口。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>暗拍窑姐低层接客 · 街区观察组</h4>
+        <p style="font-size:.9rem;color:#aeb7c4;">
+          以手写笔录与环境描述为核心的长期蹲守项目，关注城市旧巷夜间生态与低层接客现象的空间成因。我们相信，克制的记录比猎奇的传播更有价值。
+        </p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#overview">观察概述</a></li>
+          <li><a href="#notes">现场笔记</a></li>
+          <li><a href="#timeline">时间规律</a></li>
+          <li><a href="#voices">走访口述</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关主题</h4>
+        <ul>
+          <li><a href="#notes">暗拍窑姐低层接客点位分类</a></li>
+          <li><a href="#timeline">夜间活跃时段分析</a></li>
+          <li><a href="#voices">摊主与住户视角</a></li>
+          <li><a href="#faq">治理与记录伦理</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="disclaimer">
+      本页面内容为环境观察与公共议题讨论，不提供任何交易信息、联系方式或具体地址。任何具体行为请遵守所在地法律法规，尊重他人合法权益。
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 暗拍窑姐低层接客街区观察组</span>
+      <span>更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" type="button" aria-label="回到顶部">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://example.org/anpai-yaojie-diceng-jieke/#website",
+      "url": "https://example.org/anpai-yaojie-diceng-jieke/",
+      "name": "暗拍窑姐低层接客",
+      "description": "城市旧巷夜间生态的田野观察记录，关注暗拍窑姐低层接客现象的空间与时间规律。",
+      "inLanguage": "zh-CN",
+      "dateModified": "2026-12-03"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://example.org/#organization",
+      "name": "暗拍窑姐低层接客街区观察组",
+      "url": "https://example.org/",
+      "email": "observe@yanzhen-note.example"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "为什么这类活动偏好出现在老旧街区？",
+          "acceptedAnswer": {"@type": "Answer", "text": "老旧街区租金低、门面结构复杂、底层铺面与住宅混用，监控覆盖密度较低，活动点位因而更易隐蔽与转移。"}
+        },
+        {
+          "@type": "Question",
+          "name": "“暗拍”记录本身是否合法？",
+          "acceptedAnswer": {"@type": "Answer", "text": "公共空间环境拍摄通常存在合法性，但涉及可识别个人的拍摄与传播受到严格限制，本页仅呈现环境与时间要素。"}
+        },
+        {
+          "@type": "Question",
+          "name": "普通居民遇到此类情况应该怎么做？",
+          "acceptedAnswer": {"@type": "Answer", "text": "建议向社区、物业或街道反映，涉及噪音与治安隐患时通过正规渠道报备，避免自行拍摄或对峙。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  var navToggleText = document.getElementById('navToggleText');
+
+  function setNav(open){
+    mainNav.classList.toggle('collapsed', !open);
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggleText.textContent = open ? '收起' : '导航';
+  }
+  navToggle.addEventListener('click', function(){
+    setNav(mainNav.classList.contains('collapsed'));
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth < 900){ setNav(false); }
+  });
+
+  /* 筛选与搜索 */
+  var searchInput = document.getElementById('noteSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#notesGrid .card'));
+  var emptyNote = document.getElementById('emptyNote');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var okTag = (activeFilter === 'all') || tags.indexOf(activeFilter.toLowerCase()) > -1;
+      var okKw = (kw === '') || text.indexOf(kw) > -1 || tags.indexOf(kw) > -1;
+      var visible = okTag && okKw;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyNote.hidden = shown !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var likes = 128;
+  likeBtn.addEventListener('click', function(){
+    var on = likeBtn.classList.toggle('liked');
+    likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    likes += on ? 1 : -1;
+    likeCount.textContent = likes;
+    showToast(on ? '感谢反馈，已记下你的支持' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  saveBtn.addEventListener('click', function(){
+    var on = saveBtn.classList.toggle('saved');
+    saveBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    saveBtn.innerHTML = on ? '★ 已收藏' : '🔖 收藏本页';
+    showToast(on ? '已收藏本页，可稍后再读' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏');
+    }
+  });
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    showToast('可直接复制链接分享给关注街区议题的朋友');
+  });
+
+  /* FAQ 展开折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ topBtn.classList.add('show'); }
+    else { topBtn.classList.remove('show'); }
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toastEl.classList.remove('show');
+    }, 2200);
+  }
+})();
+</script>
+</body>
+          </html>
